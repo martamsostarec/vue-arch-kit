@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Source files (already compiled to dist/)
+src/
+
+# Test files
+test-app/
+coverage/
+*.test.ts
+*.spec.ts
+
+# Config files
+tsconfig.json
+.eslintrc*
+.editorconfig
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
